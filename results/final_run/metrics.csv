@@ -1,0 +1,25 @@
+category,metric,value,unit,notes
+simulation,agents,25,agents,
+simulation,simulated_duration,48,game_hours,
+simulation,step_duration,10,seconds_per_step,
+simulation,total_steps,17280,steps,
+simulation,llm_calls,175229,calls,
+simulation,cached_calls,1613,calls,
+simulation,input_tokens,121000000,tokens,Approximate as reported
+simulation,output_tokens,4350000,tokens,Approximate as reported
+memory,starting_memories,249,memories,
+memory,ending_memories,82874,memories,
+evaluation,party_awareness,92,percent,23 of 25 agents
+evaluation,election_awareness,20,percent,5 of 25 agents
+evaluation,network_density,0.997,ratio,Knows-whom graph
+evaluation,mutual_network_density,0.880,ratio,Both agents know each other
+evaluation,party_attendance,14,agents,Of 23 agents who knew
+evaluation,correct_party_time_and_place,13,agents,Of 23 agents who knew
+evaluation,unsupported_party_claims,0,claims,No unsupported party-knowledge claims
+evaluation,made_up_person_claims,2,agents,Claimed to know Kane Martinez
+fact_check,lines_checked,11118,lines,
+fact_check,claims_checked,12469,claims,
+fact_check,unsupported_claims_removed,670,claims,5.4 percent of claims checked
+fact_check,lines_changed,560,lines,
+conversation_memory,facts_saved,8626,facts,
+conversation_memory,agents_with_correct_time_from_fix_D,10,agents,Of 13 who knew correct time and place
