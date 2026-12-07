@@ -1,0 +1,10 @@
+retrieval_configuration,fact,agents_holding_fact,found_in_top_50,mean_rank
+Original retrieval (no fixes),Party,25,25,1.0
+Original retrieval (no fixes),Election,25,25,1.1
+Original retrieval (no fixes),Party time (5 pm),4,4,1.2
+Fixes A+B,Party,25,25,1.0
+Fixes A+B,Election,25,25,1.9
+Fixes A+B,Party time (5 pm),4,4,1.2
+Fixes A-D,Party,25,25,1.0
+Fixes A-D,Election,25,25,2.5
+Fixes A-D,Party time (5 pm),4,4,1.2
